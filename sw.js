@@ -1,7 +1,7 @@
 /* Service worker: guarda la aplicación en caché para que abra y funcione sin
    internet (PWA). Las peticiones a Supabase no pasan por aquí: la app las hace
    directamente y su sincronización offline vive en js/sync.js. */
-const VERSION = '2.0';
+const VERSION = '2.0.1';
 const CACHE = 'serafin-cedeno-v' + VERSION;
 const ASSETS = [
   './',
