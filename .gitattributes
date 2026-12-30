@@ -1,0 +1,10 @@
+# Texto con saltos de línea LF (estables en Windows, Linux y macOS)
+* text=auto eol=lf
+
+# Archivos binarios
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.xlsx binary

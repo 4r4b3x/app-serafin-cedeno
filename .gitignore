@@ -1,0 +1,16 @@
+# Archivos del sistema y editores
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.swp
+
+# Dependencias o builds (la app no usa ninguna, por si acaso)
+node_modules/
+dist/
+
+# Configuración local con claves privadas (no usar: la anon key es pública)
+.env
+.env.*

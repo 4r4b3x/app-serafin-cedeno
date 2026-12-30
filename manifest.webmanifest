@@ -1,0 +1,18 @@
+{
+  "name": "Reportes Escolares · Escuela Serafín Cedeño",
+  "short_name": "Serafín Cedeño",
+  "description": "Estudiantes, asistencia, incidencias, reportes mensuales y Reporte de Actividades CBIT. Funciona sin internet y sincroniza entre equipos.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./index.html#/inicio",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fa",
+  "theme_color": "#0e1f38",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
