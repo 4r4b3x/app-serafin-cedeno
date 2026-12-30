@@ -95,6 +95,9 @@ const Cloud = (function () {
     const raw = errorMessage(data, 'No se pudo completar la operación.');
     const msg = String(raw).toLowerCase();
     if (msg.indexOf('invalid login') !== -1 || msg.indexOf('invalid credentials') !== -1) return 'Correo o contraseña incorrectos.';
+    if (msg.indexOf('email_provider_disabled') !== -1 || msg.indexOf('email logins are disabled') !== -1 || msg.indexOf('email signups are disabled') !== -1 || (msg.indexOf('email provider') !== -1 && msg.indexOf('disabled') !== -1)) {
+      return 'El acceso con correo está desactivado en Supabase. Actívalo en Authentication → Providers → Email (deja “Confirm email” desactivado y “Allow new users to sign up” activado) y guarda los cambios.';
+    }
     if (msg.indexOf('email not confirmed') !== -1) return 'Debes confirmar tu correo antes de iniciar sesión.';
     if (msg.indexOf('already registered') !== -1 || msg.indexOf('already been registered') !== -1 || msg.indexOf('user already exists') !== -1) return 'Ya existe una cuenta con ese correo.';
     if (msg.indexOf('password') !== -1 && (msg.indexOf('least') !== -1 || msg.indexOf('short') !== -1 || msg.indexOf('weak') !== -1)) return 'La contraseña es demasiado corta (mínimo 6 caracteres).';
